@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual env
+venv/
+.env/
+.env
+
+# IDE/editor
+.vscode/
+
+# Database folder (kalau mau exclude)
+database/
+*.db
+*.sqlite3

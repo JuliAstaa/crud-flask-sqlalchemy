@@ -1,0 +1,12 @@
+{% extends "base.html" %} {% block edit %}
+<form action="{{url_for('edit', id=user.id)}}" method="POST">
+  <label for="username">Username</label>
+  <input type="text" name="username" id="username" value="{{user.username}}" />
+  <br />
+  <label for="email">Email</label>
+  <input type="email" name="email" id="email" value="{{user.email}}" />
+  <br />
+  <input type="submit" value="Simpan perubahan" />
+</form>
+
+{% endblock %}

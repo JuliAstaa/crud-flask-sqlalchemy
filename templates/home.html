@@ -1,0 +1,26 @@
+{% extends "base.html" %} {% block users %}
+<div>
+  <table border="1">
+    <tr>
+      <th>Username</th>
+      <th>Email</th>
+      <th>Action</th>
+    </tr>
+    {% if not users %}
+    <tr>
+      <td colspan="3">BELUM ADA DATA</td>
+    </tr>
+    {% else %} {% for user in users %}
+    <tr>
+      <td>{{user.username}}</td>
+      <td>{{user.email}}</td>
+      <td>
+        <a href="{{url_for('edit', id=user.id)}}">Edit</a> ||
+        <a href="{{url_for('delete', id=user.id)}}">Delete</a>
+      </td>
+    </tr>
+    {% endfor %} {% endif %}
+  </table>
+  <a href="{{url_for('add')}}">Tambah data baru cihuy</a>
+</div>
+{% endblock %}
